@@ -209,7 +209,12 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
 }
 .controls input[type="range"] { flex: 1; }
-.controls label.drawing-row span:first-child { width: 72px; }
+.controls label.drawing-row span:first-child { width: 84px; }
+.controls label.axes-row span {
+  width: auto;
+  text-align: left;
+  font-family: inherit;
+}
 .controls select {
   flex: 1;
   min-width: 0;
